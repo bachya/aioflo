@@ -8,6 +8,7 @@ from aiohttp import ClientSession, ClientTimeout
 from aiohttp.client_exceptions import ClientError
 
 from .alarm import Alarm
+from .alert import Alert
 from .const import API_V2_BASE
 from .device import Device
 from .errors import RequestError
@@ -70,6 +71,7 @@ class API:  # pylint: disable=too-few-public-methods,too-many-instance-attribute
         self._username: str = username
 
         self.alarm: Alarm = Alarm(self._request)
+        self.alert: Alert = Alert(self._request)
         self.location: Location = Location(self._request)
         self.water: Water = Water(self._request)
         self.device: Device = Device(self._request)

@@ -47,6 +47,13 @@ async def main() -> None:
     # Get all alarms:
     alarms = await api.alarm.get_all()
 
+    # Get the alerts currently pending on a device:
+    alerts = await api.alert.get_triggered(first_device_id)
+
+    # Dismiss an alert type (e.g. alarm 28, small drip) on a device; pass
+    # snooze_seconds to also mute it for that long:
+    await api.alert.clear(first_device_id, [28], snooze_seconds=0)
+
     # Run a health test
     health_test_response = await api.device.run_health_test(first_device_id)
 
@@ -139,6 +146,13 @@ async def main() -> None:
 
         # Get all alarms:
         alarms = await api.alarm.get_all()
+
+        # Get the alerts currently pending on a device:
+        alerts = await api.alert.get_triggered(first_device_id)
+
+        # Dismiss an alert type (e.g. alarm 28, small drip) on a device; pass
+        # snooze_seconds to also mute it for that long:
+        await api.alert.clear(first_device_id, [28], snooze_seconds=0)
 
         # Run a health test
         health_test_response = await api.device.run_health_test(first_device_id)

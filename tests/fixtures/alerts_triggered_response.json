@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "b4e3c2a1-0000-4000-8000-000000000001",
+      "alarm": {"id": 57, "severity": "warning"},
+      "deviceId": "98765",
+      "status": "triggered",
+      "locationId": "mmnnoopp",
+      "systemMode": "home",
+      "displayTitle": "Pressure Over Recommended Max",
+      "displayMessage": "The water pressure at your home on average is higher than the max recommended pressure of 80 psi.",
+      "fwValues": {"gpm": 0, "galUsed": 0, "psiDelta": null, "leakLossMinGal": 0, "leakLossMaxGal": 0, "flowEventDuration": 0},
+      "updateAt": "2026-12-10T16:02:42-08:00",
+      "createAt": "2026-12-10T16:02:42-08:00"
+    },
+    {
+      "id": "b4e3c2a1-0000-4000-8000-000000000002",
+      "alarm": {"id": 28, "severity": "warning"},
+      "deviceId": "98765",
+      "status": "triggered",
+      "locationId": "mmnnoopp",
+      "systemMode": "home",
+      "displayTitle": "Small Drip Detected",
+      "displayMessage": "A small drip was detected during your MicroLeak Test.",
+      "fwValues": {"gpm": 0, "galUsed": 0, "psiDelta": null, "leakLossMinGal": 0, "leakLossMaxGal": 0, "flowEventDuration": 0},
+      "updateAt": "2026-11-13T01:30:36-08:00",
+      "createAt": "2026-11-13T01:30:36-08:00"
+    }
+  ],
+  "total": 2
+}
